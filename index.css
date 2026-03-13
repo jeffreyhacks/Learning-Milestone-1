@@ -1,0 +1,68 @@
+header{
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+            background-color: #555;   
+            padding: 10px;
+            display: flex;              
+            gap: 350px;                  
+            border-radius: 6px;
+        }  
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+nav a:hover {
+    background-color: #333;     
+    color: #fff;                
+}
+nav a.active {
+            background-color: #007BFF;  
+            color: #fff;                
+        }
+main {
+        display: block;
+        margin-top: 20px;
+        color:#555;
+}
+main p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.london {
+            background: #a9b1a8;
+            padding: 15px;
+            border-radius: 6px;
+        }
+.paris {
+        background: #a9b1a8;
+        padding: 15px;
+        border-radius: 6px;
+        }
+        .tokyo {
+            background: #a9b1a8;
+            padding: 15px;
+            border-radius: 6px;
+        }
+        .newyork {
+            background: #a9b1a8;
+            padding: 15px;
+            border-radius: 6px;
+        }
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    object-fit: contain;
+    object-position: center; 
+}
